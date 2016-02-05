@@ -84,14 +84,14 @@
 
 ✅[getBaseURI](global→getBaseURI)<br />
 ✅[resolveURI](global→resolveURI)<br />
-[getUniqueId](global→getUniqueId)<br />
+✅[getUniqueId](global→getUniqueId)<br />
 [getDate](global→getDate)<br />
 ✅[getWeekDayNameShort](global→getWeekDayNameShort)<br />
 ✅[getWeekDayNameLong](global→getWeekDayNameLong)<br />
 ✅[getMonthNameShort](global→getMonthNameShort)<br />
 ✅[getMonthNameLong](global→getMonthNameLong)<br />
-[getMax](global→getMax)<br />
-[getMin](global→getMin)<br />
+✅[getMax](global→getMax)<br />
+✅[getMin](global→getMin)<br />
 [range](global→range)<br />
 [getDayOfWeek](global→getDayOfWeek)<br />
 [getDaysInMonth](global→getDaysInMonth)<br />
