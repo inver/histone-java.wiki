@@ -85,7 +85,7 @@
 ✅[getBaseURI](global→getBaseURI)<br />
 ✅[resolveURI](global→resolveURI)<br />
 ✅[getUniqueId](global→getUniqueId)<br />
-[getDate](global→getDate)<br />
+✅[getDate](global→getDate)<br />
 ✅[getWeekDayNameShort](global→getWeekDayNameShort)<br />
 ✅[getWeekDayNameLong](global→getWeekDayNameLong)<br />
 ✅[getMonthNameShort](global→getMonthNameShort)<br />
