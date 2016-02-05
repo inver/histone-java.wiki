@@ -82,20 +82,20 @@
 
 ##### [Built-in functions](built-in-functions)
 
-[getBaseURI](global→getBaseURI)<br />
-[resolveURI](global→resolveURI)<br />
+[getBaseURI](global→getBaseURI)✅<br />
+[resolveURI](global→resolveURI)✅<br />
 [getUniqueId](global→getUniqueId)<br />
 [getDate](global→getDate)<br />
-[getWeekDayNameShort](global→getWeekDayNameShort)<br />
-[getWeekDayNameLong](global→getWeekDayNameLong)<br />
-[getMonthNameShort](global→getMonthNameShort)<br />
-[getMonthNameLong](global→getMonthNameLong)<br />
+[getWeekDayNameShort](global→getWeekDayNameShort)✅<br />
+[getWeekDayNameLong](global→getWeekDayNameLong)✅<br />
+[getMonthNameShort](global→getMonthNameShort)✅<br />
+[getMonthNameLong](global→getMonthNameLong)✅<br />
 [getMax](global→getMax)<br />
 [getMin](global→getMin)<br />
 [range](global→range)<br />
 [getDayOfWeek](global→getDayOfWeek)<br />
 [getDaysInMonth](global→getDaysInMonth)<br />
-[getRand](global→getRand)<br />
+[getRand](global→getRand)✅<br />
 [loadText](global→loadText)<br />
 [loadJSON](global→loadJSON)<br />
 [require](global→require)<br />
