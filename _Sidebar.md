@@ -92,7 +92,7 @@
 ✅[getMonthNameLong](global→getMonthNameLong)<br />
 ✅[getMax](global→getMax)<br />
 ✅[getMin](global→getMin)<br />
-[range](global→range)<br />
+✅[range](global→range)<br />
 [getDayOfWeek](global→getDayOfWeek)<br />
 [getDaysInMonth](global→getDaysInMonth)<br />
 ✅[getRand](global→getRand)<br />
