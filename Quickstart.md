@@ -26,7 +26,7 @@ private class HistoneEvaluator {
         RunTimeTypeInfo rtti = new RunTimeTypeInfo(Executors.newFixedThreadPool(20));
 
         Context ctx = Context.createRoot(baseUri, rtti);
-        String template = "{{Hello world!}}";
+        String template = "{{'Hello world!'}}";
 
         ExpAstNode node = parser.process(template, baseUri);
         String result = evaluator.process(node, ctx);
