@@ -6,7 +6,7 @@
 &nbsp;↪&nbsp;✅[toJSON](Undefined→toJSON)<br />
 [Null](null)<br />
 &nbsp;↪&nbsp;[isNull](Null→isNull)<br />
-&nbsp;↪&nbsp;[toString](Null→toString)<br />
+&nbsp;↪&nbsp;✅[toString](Null→toString)<br />
 &nbsp;↪&nbsp;[toBoolean](Null→toBoolean)<br />
 &nbsp;↪&nbsp;[toJSON](Null→toJSON)<br />
 [Boolean](boolean)<br />
@@ -18,7 +18,7 @@
 &nbsp;↪&nbsp;[isNumber](Number→isNumber)<br />
 &nbsp;↪&nbsp;[isInt](Number→isInt)<br />
 &nbsp;↪&nbsp;[isFloat](Number→isFloat)<br />
-&nbsp;↪&nbsp;[toString](Number→toString)<br />
+&nbsp;↪&nbsp;✅[toString](Number→toString)<br />
 &nbsp;↪&nbsp;[toBoolean](Number→toBoolean)<br />
 &nbsp;↪&nbsp;[toJSON](Number→toJSON)<br />
 &nbsp;↪&nbsp;[toNumber](Number→toNumber)<br />
@@ -30,7 +30,7 @@
 &nbsp;↪&nbsp;[toFixed](Number→toFixed)<br />
 [String](string)<br />
 &nbsp;↪&nbsp;[isString](String→isString)<br />
-&nbsp;↪&nbsp;[toString](String→toString)<br />
+&nbsp;↪&nbsp;✅[toString](String→toString)<br />
 &nbsp;↪&nbsp;[toBoolean](String→toBoolean)<br />
 &nbsp;↪&nbsp;[toJSON](String→toJSON)<br />
 &nbsp;↪&nbsp;[toNumber](String→toNumber)<br />
