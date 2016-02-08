@@ -5,7 +5,7 @@
 &nbsp;↪&nbsp;✅[toBoolean](Undefined→toBoolean)<br />
 &nbsp;↪&nbsp;✅[toJSON](Undefined→toJSON)<br />
 [Null](null)<br />
-&nbsp;↪&nbsp;[isNull](Null→isNull)<br />
+&nbsp;↪&nbsp;✅[isNull](Null→isNull)<br />
 &nbsp;↪&nbsp;✅[toString](Null→toString)<br />
 &nbsp;↪&nbsp;[toBoolean](Null→toBoolean)<br />
 &nbsp;↪&nbsp;[toJSON](Null→toJSON)<br />
