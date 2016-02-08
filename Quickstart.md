@@ -19,16 +19,19 @@ compile 'ru.megafon:histone:2.0.0'
 ```java
 private class HistoneEvaluator {
     public static void main(String[] args) {
-        
-        Parser parser = new Parser();
+        String baseUri = "http://localhost/histone/";
 
+        Parser parser = new Parser();
         Evaluator evaluator = new Evaluator();
         RunTimeTypeInfo rtti = new RunTimeTypeInfo(Executors.newFixedThreadPool(20));
-        Context ctx = Context.createRoot("http://localhost/histone/", rtti);
 
-        String template = "{{'Hello world!'}}";
+        Context ctx = Context.createRoot(baseUri, rtti);
+        String template = "{{Hello world!}}";
 
-        
+        ExpAstNode node = parser.process(template, baseUri);
+        String result = evaluator.process(node, ctx);
+
+        Assert.isTrue(result.equals("Hello world!"));
     }
 }
 ```
