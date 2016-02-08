@@ -2,8 +2,8 @@
 [Undefined](undefined)<br />
 &nbsp;↪&nbsp;✅[isUndefined](Undefined→isUndefined)<br />
 &nbsp;↪&nbsp;✅[toString](Undefined→toString)<br />
-&nbsp;↪&nbsp;✅[toBoolean](Undefined→toBoolean)<br />
-&nbsp;↪&nbsp;✅[toJSON](Undefined→toJSON)<br />
+&nbsp;↪&nbsp;[toBoolean](Undefined→toBoolean)<br />
+&nbsp;↪&nbsp;[toJSON](Undefined→toJSON)<br />
 [Null](null)<br />
 &nbsp;↪&nbsp;✅[isNull](Null→isNull)<br />
 &nbsp;↪&nbsp;✅[toString](Null→toString)<br />
