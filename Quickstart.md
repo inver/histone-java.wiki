@@ -1,5 +1,5 @@
 There are a simple example of using histone.
-</br>
+
 1. Add histone as dependency:</br>
 
 Maven:
