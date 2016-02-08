@@ -1,6 +1,5 @@
-There are a simple example of using histone.
-
-1. Add histone as dependency:</br>
+There are simple example of using histone.
+##### 1. Add histone as dependency
 
 Maven:
 ```xml
@@ -15,7 +14,7 @@ Gradle:
 compile 'ru.megafon:histone:2.0.0'
 ```
 
-2. Add simple usage of histone:
+##### 2. Add simple usage of histone
 ```java
 private class HistoneEvaluator {
     public static void main(String[] args) {
