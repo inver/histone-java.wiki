@@ -23,11 +23,11 @@
 &nbsp;↪&nbsp;✅[toJSON](Number→toJSON)<br />
 &nbsp;↪&nbsp;✅[toNumber](Number→toNumber)<br />
 &nbsp;↪&nbsp;✅[toAbs](Number→toAbs)<br />
-&nbsp;↪&nbsp;[toFloor](Number→toFloor)<br />
-&nbsp;↪&nbsp;[toCeil](Number→toCeil)<br />
-&nbsp;↪&nbsp;[toRound](Number→toRound)<br />
-&nbsp;↪&nbsp;[toChar](Number→toChar)<br />
-&nbsp;↪&nbsp;[toFixed](Number→toFixed)<br />
+&nbsp;↪&nbsp;✅[toFloor](Number→toFloor)<br />
+&nbsp;↪&nbsp;✅[toCeil](Number→toCeil)<br />
+&nbsp;↪&nbsp;✅[toRound](Number→toRound)<br />
+&nbsp;↪&nbsp;✅[toChar](Number→toChar)<br />
+&nbsp;↪&nbsp;✅[toFixed](Number→toFixed)<br />
 [String](string)<br />
 &nbsp;↪&nbsp;[isString](String→isString)<br />
 &nbsp;↪&nbsp;✅[toString](String→toString)<br />
