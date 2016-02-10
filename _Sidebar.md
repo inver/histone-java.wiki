@@ -44,6 +44,7 @@
 &nbsp;↪&nbsp;[slice](String→slice)<br />
 [RegExp](regexp)<br />
 &nbsp;↪&nbsp;[test](RegExp→test)<br />
+&nbsp;↪&nbsp;[isRegExp](RegExp→isRegExp)<br />
 [Array](array)<br />
 &nbsp;↪&nbsp;[[] operator](Array[])<br />
 &nbsp;↪&nbsp;[length](Array→length)<br />
