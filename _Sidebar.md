@@ -42,6 +42,8 @@
 &nbsp;↪&nbsp;[charCodeAt](String→charCodeAt)<br />
 &nbsp;↪&nbsp;[strip](String→strip)<br />
 &nbsp;↪&nbsp;[slice](String→slice)<br />
+&nbsp;↪&nbsp;[htmlentities](String→htmlentities)<br />
+&nbsp;↪&nbsp;[replace](String→replace)<br />
 [RegExp](regexp)<br />
 &nbsp;↪&nbsp;[test](RegExp→test)<br />
 &nbsp;↪&nbsp;[isRegExp](RegExp→isRegExp)<br />
