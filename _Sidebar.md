@@ -46,6 +46,7 @@
 &nbsp;↪&nbsp;[test](RegExp→test)<br />
 &nbsp;↪&nbsp;[isRegExp](RegExp→isRegExp)<br />
 [Array](array)<br />
+&nbsp;↪&nbsp;[isArray](Array→isArray)<br />
 &nbsp;↪&nbsp;[[] operator](Array[])<br />
 &nbsp;↪&nbsp;[length](Array→length)<br />
 &nbsp;↪&nbsp;[keys](Array→keys)<br />
