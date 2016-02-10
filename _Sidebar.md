@@ -35,7 +35,7 @@
 &nbsp;↪&nbsp;✅[toJSON](String→toJSON)<br />
 &nbsp;↪&nbsp;[toNumber](String→toNumber)<br />
 &nbsp;↪&nbsp;[[] operator](String[])<br />
-&nbsp;↪&nbsp;[size](String→size)<br />
+&nbsp;↪&nbsp;[length](String→length)<br />
 &nbsp;↪&nbsp;[toLowerCase](String→toLowerCase)<br />
 &nbsp;↪&nbsp;[toUpperCase](String→toUpperCase)<br />
 &nbsp;↪&nbsp;[split](String→split)<br />
@@ -46,7 +46,7 @@
 &nbsp;↪&nbsp;[test](RegExp→test)<br />
 [Array](array)<br />
 &nbsp;↪&nbsp;[[] operator](Array[])<br />
-&nbsp;↪&nbsp;[size](Array→size)<br />
+&nbsp;↪&nbsp;[length](Array→length)<br />
 &nbsp;↪&nbsp;[keys](Array→keys)<br />
 &nbsp;↪&nbsp;[values](Array→values)<br />
 &nbsp;↪&nbsp;[reverse](Array→reverse)<br />
@@ -57,6 +57,12 @@
 &nbsp;↪&nbsp;[some](Array→some)<br />
 &nbsp;↪&nbsp;[filter](Array→filter)<br />
 &nbsp;↪&nbsp;[map](Array→map)<br />
+&nbsp;↪&nbsp;[reduce](Array→reduce)<br />
+&nbsp;↪&nbsp;[find](Array→find)<br />
+&nbsp;↪&nbsp;[forEach](Array→forEach)<br />
+&nbsp;↪&nbsp;[group](Array→group)<br />
+&nbsp;↪&nbsp;[sort](Array→sort)<br />
+&nbsp;↪&nbsp;[htmlentities](Array→htmlentities)<br />
 [Macro](macro)<br />
 &nbsp;↪&nbsp;[bind](Macro→bind)<br />
 &nbsp;↪&nbsp;[call](Macro→call)<br />
