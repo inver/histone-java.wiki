@@ -64,7 +64,7 @@
 &nbsp;↪&nbsp;[sort](Array→sort)<br />
 &nbsp;↪&nbsp;[htmlentities](Array→htmlentities)<br />
 [Macro](macro)<br />
-&nbsp;↪&nbsp;[bind](Macro→isMacro)<br />
+&nbsp;↪&nbsp;[isMacro](Macro→isMacro)<br />
 &nbsp;↪&nbsp;[bind](Macro→bind)<br />
 &nbsp;↪&nbsp;[call](Macro→call)<br />
 &nbsp;↪&nbsp;[extend](Macro→extend)<br />
