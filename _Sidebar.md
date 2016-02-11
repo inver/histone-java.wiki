@@ -50,9 +50,9 @@
 [Array](array)<br />
 &nbsp;↪&nbsp;[isArray](Array→isArray)<br />
 &nbsp;↪&nbsp;[[] operator](Array[])<br />
-&nbsp;↪&nbsp;[length](Array→length)<br />
-&nbsp;↪&nbsp;[keys](Array→keys)<br />
-&nbsp;↪&nbsp;[values](Array→values)<br />
+&nbsp;↪&nbsp;✅[length](Array→length)<br />
+&nbsp;↪&nbsp;✅[keys](Array→keys)<br />
+&nbsp;↪&nbsp;✅[values](Array→values)<br />
 &nbsp;↪&nbsp;[reverse](Array→reverse)<br />
 &nbsp;↪&nbsp;[slice](Array→slice)<br />
 &nbsp;↪&nbsp;✅[chunk](Array→chunk)<br />
