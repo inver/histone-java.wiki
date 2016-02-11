@@ -55,11 +55,11 @@
 &nbsp;↪&nbsp;[values](Array→values)<br />
 &nbsp;↪&nbsp;[reverse](Array→reverse)<br />
 &nbsp;↪&nbsp;[slice](Array→slice)<br />
-&nbsp;↪&nbsp;[chunk](Array→chunk)<br />
+&nbsp;↪&nbsp;✅[chunk](Array→chunk)<br />
 &nbsp;↪&nbsp;✅[join](Array→join)<br />
 &nbsp;↪&nbsp;✅[every](Array→every)<br />
 &nbsp;↪&nbsp;✅[some](Array→some)<br />
-&nbsp;↪&nbsp;[filter](Array→filter)<br />
+&nbsp;↪&nbsp;✅[filter](Array→filter)<br />
 &nbsp;↪&nbsp;✅[map](Array→map)<br />
 &nbsp;↪&nbsp;[reduce](Array→reduce)<br />
 &nbsp;↪&nbsp;[find](Array→find)<br />
