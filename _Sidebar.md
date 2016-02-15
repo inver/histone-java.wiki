@@ -109,4 +109,4 @@
 ✅[getRand](global→getRand)<br />
 [loadText](global→loadText)<br />
 [loadJSON](global→loadJSON)<br />
-[require](global→require)<br />
+✅[require](global→require)<br />
