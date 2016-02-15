@@ -61,11 +61,11 @@
 &nbsp;↪&nbsp;✅[some](Array→some)<br />
 &nbsp;↪&nbsp;✅[filter](Array→filter)<br />
 &nbsp;↪&nbsp;✅[map](Array→map)<br />
-&nbsp;↪&nbsp;[reduce](Array→reduce)<br />
+&nbsp;↪&nbsp;✅[reduce](Array→reduce)<br />
 &nbsp;↪&nbsp;[find](Array→find)<br />
 &nbsp;↪&nbsp;[forEach](Array→forEach)<br />
 &nbsp;↪&nbsp;[group](Array→group)<br />
-&nbsp;↪&nbsp;[sort](Array→sort)<br />
+&nbsp;↪&nbsp;✅[sort](Array→sort)<br />
 &nbsp;↪&nbsp;[htmlentities](Array→htmlentities)<br />
 [Macro](macro)<br />
 &nbsp;↪&nbsp;[isMacro](Macro→isMacro)<br />
