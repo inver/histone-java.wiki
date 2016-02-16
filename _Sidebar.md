@@ -4,16 +4,19 @@
 &nbsp;↪&nbsp;✅[toString](Undefined→toString)<br />
 &nbsp;↪&nbsp;✅[toBoolean](Undefined→toBoolean)<br />
 &nbsp;↪&nbsp;✅[toJSON](Undefined→toJSON)<br />
+&nbsp;↪&nbsp;✅[isMacro](Undefined→isMacro)<br />
 [Null](null)<br />
 &nbsp;↪&nbsp;✅[isNull](Null→isNull)<br />
 &nbsp;↪&nbsp;✅[toString](Null→toString)<br />
 &nbsp;↪&nbsp;✅[toBoolean](Null→toBoolean)<br />
 &nbsp;↪&nbsp;✅[toJSON](Null→toJSON)<br />
+&nbsp;↪&nbsp;✅[isMacro](Null→isMacro)<br />
 [Boolean](boolean)<br />
 &nbsp;↪&nbsp;✅[isBoolean](Boolean→isBoolean)<br />
 &nbsp;↪&nbsp;✅[toString](Boolean→toString)<br />
 &nbsp;↪&nbsp;✅[toBoolean](Boolean→toBoolean)<br />
 &nbsp;↪&nbsp;✅[toJSON](Boolean→toJSON)<br />
+&nbsp;↪&nbsp;✅[isMacro](Boolean→isMacro)<br />
 [Number](number)<br />
 &nbsp;↪&nbsp;✅[isNumber](Number→isNumber)<br />
 &nbsp;↪&nbsp;✅[isInt](Number→isInt)<br />
@@ -28,6 +31,7 @@
 &nbsp;↪&nbsp;✅[toRound](Number→toRound)<br />
 &nbsp;↪&nbsp;✅[toChar](Number→toChar)<br />
 &nbsp;↪&nbsp;✅[toFixed](Number→toFixed)<br />
+&nbsp;↪&nbsp;✅[isMacro](Number→isMacro)<br />
 [String](string)<br />
 &nbsp;↪&nbsp;[isString](String→isString)<br />
 &nbsp;↪&nbsp;✅[toString](String→toString)<br />
@@ -44,9 +48,11 @@
 &nbsp;↪&nbsp;[slice](String→slice)<br />
 &nbsp;↪&nbsp;[htmlentities](String→htmlentities)<br />
 &nbsp;↪&nbsp;[replace](String→replace)<br />
+&nbsp;↪&nbsp;✅[isMacro](String→isMacro)<br />
 [RegExp](regexp)<br />
 &nbsp;↪&nbsp;[test](RegExp→test)<br />
 &nbsp;↪&nbsp;[isRegExp](RegExp→isRegExp)<br />
+&nbsp;↪&nbsp;✅[isMacro](RegExp→isMacro)<br />
 [Array](array)<br />
 &nbsp;↪&nbsp;[isArray](Array→isArray)<br />
 &nbsp;↪&nbsp;[[] operator](Array[])<br />
@@ -67,12 +73,12 @@
 &nbsp;↪&nbsp;[group](Array→group)<br />
 &nbsp;↪&nbsp;✅[sort](Array→sort)<br />
 &nbsp;↪&nbsp;[htmlentities](Array→htmlentities)<br />
+&nbsp;↪&nbsp;✅[isMacro](Array→isMacro)<br />
 [Macro](macro)<br />
-&nbsp;↪&nbsp;[isMacro](Macro→isMacro)<br />
 &nbsp;↪&nbsp;✅[bind](Macro→bind)<br />
 &nbsp;↪&nbsp;✅[call](Macro→call)<br />
 &nbsp;↪&nbsp;✅[extend](Macro→extend)<br />
-
+&nbsp;↪&nbsp;✅[isMacro](Macro→isMacro)<br />
 ##### [Operators](Operators)
 [Ternary operator](Ternary-operator)<br />
 [Logical operators](Logical-operators)<br />
