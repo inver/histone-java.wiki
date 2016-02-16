@@ -54,7 +54,7 @@
 &nbsp;↪&nbsp;✅[keys](Array→keys)<br />
 &nbsp;↪&nbsp;✅[values](Array→values)<br />
 &nbsp;↪&nbsp;✅[reverse](Array→reverse)<br />
-&nbsp;↪&nbsp;[slice](Array→slice)<br />
+&nbsp;↪&nbsp;✅[slice](Array→slice)<br />
 &nbsp;↪&nbsp;✅[chunk](Array→chunk)<br />
 &nbsp;↪&nbsp;✅[join](Array→join)<br />
 &nbsp;↪&nbsp;✅[every](Array→every)<br />
@@ -69,9 +69,9 @@
 &nbsp;↪&nbsp;[htmlentities](Array→htmlentities)<br />
 [Macro](macro)<br />
 &nbsp;↪&nbsp;[isMacro](Macro→isMacro)<br />
-&nbsp;↪&nbsp;[bind](Macro→bind)<br />
-&nbsp;↪&nbsp;[call](Macro→call)<br />
-&nbsp;↪&nbsp;[extend](Macro→extend)<br />
+&nbsp;↪&nbsp;✅[bind](Macro→bind)<br />
+&nbsp;↪&nbsp;✅[call](Macro→call)<br />
+&nbsp;↪&nbsp;✅[extend](Macro→extend)<br />
 
 ##### [Operators](Operators)
 [Ternary operator](Ternary-operator)<br />
