@@ -79,7 +79,7 @@
 &nbsp;↪&nbsp;✅[reduce](Array→reduce)<br />
 &nbsp;↪&nbsp;✅[find](Array→find)<br />
 &nbsp;↪&nbsp;[forEach](Array→forEach)<br />
-&nbsp;↪&nbsp;[group](Array→group)<br />
+&nbsp;↪&nbsp;✅[group](Array→group)<br />
 &nbsp;↪&nbsp;✅[sort](Array→sort)<br />
 &nbsp;↪&nbsp;[htmlentities](Array→htmlentities)<br />
 &nbsp;↪&nbsp;✅[isMacro](Array→isMacro)<br />
