@@ -64,7 +64,7 @@
 &nbsp;↪&nbsp;[isMacro](RegExp→isMacro)<br />
 &nbsp;↪&nbsp;[isArray](RegExp→isArray)<br />
 [Array](array)<br />
-&nbsp;↪&nbsp;[[] operator](Array[])<br />
+&nbsp;↪&nbsp;✅[[] operator](Array[])<br />
 &nbsp;↪&nbsp;✅[length](Array→length)<br />
 &nbsp;↪&nbsp;✅[keys](Array→keys)<br />
 &nbsp;↪&nbsp;✅[values](Array→values)<br />
@@ -78,7 +78,6 @@
 &nbsp;↪&nbsp;✅[map](Array→map)<br />
 &nbsp;↪&nbsp;✅[reduce](Array→reduce)<br />
 &nbsp;↪&nbsp;✅[find](Array→find)<br />
-&nbsp;↪&nbsp;[forEach](Array→forEach)<br />
 &nbsp;↪&nbsp;✅[group](Array→group)<br />
 &nbsp;↪&nbsp;✅[sort](Array→sort)<br />
 &nbsp;↪&nbsp;[htmlentities](Array→htmlentities)<br />
